@@ -1,4 +1,4 @@
-public class Main {
+public class task1 {
     private final int start;
     private final int end;
     private boolean oddTurn = true; // Start with odd thread
