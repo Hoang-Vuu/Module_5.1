@@ -48,7 +48,7 @@ public class task1 {
         int start = 1;  // starting number
         int end = 20;   // ending number
 
-        Main printer = new Main(start, end);
+        task1 printer = new task1(start, end);
 
         Thread oddThread = new Thread(printer::printOdd);
         Thread evenThread = new Thread(printer::printEven);
