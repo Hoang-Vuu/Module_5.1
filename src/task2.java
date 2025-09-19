@@ -1,4 +1,4 @@
-package PACKAGE_NAME;
+import java.util.Random;
 
 public class task2 {
 }
