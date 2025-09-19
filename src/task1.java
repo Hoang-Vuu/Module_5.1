@@ -3,7 +3,7 @@ public class Main {
     private final int end;
     private boolean oddTurn = true; // Start with odd thread
 
-    public Main(int start, int end) {
+    public task1(int start, int end) {
         this.start = start;
         this.end = end;
     }
